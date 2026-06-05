@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+h2 {
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+/* Layout container */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Control bar */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+/* Buttons */
+button {
+  background: #1e293b;
+  color: white;
+  border: 1px solid #334155;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  font-weight: 500;
+}
+
+button:hover {
+  background: #334155;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* Canvas wrapper */
+canvas {
+  border-radius: 12px;
+  border: 2px solid #334155;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  background: white;
+}
+
+/* Slider */
+input[type="range"] {
+  accent-color: #38bdf8;
+}
